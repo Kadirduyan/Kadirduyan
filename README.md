@@ -115,6 +115,12 @@ Wi-Fi üzerinden kontrol edilen **akıllı kapı kilidi**: ESP8266, LM2596 ile g
 
 ---
 
+### ⚡ GitHub Overview
+
+<img src="https://streak-stats.demolab.com?user=Kadirduyan&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub katkı serisi" />
+
+---
+
 <div align="center">
 
 <sub>İş birliği, staj ve proje teklifleri için <a href="https://www.linkedin.com/in/kadir-duyan4">LinkedIn</a> ya da <a href="mailto:kadirduyan482@gmail.com">e-posta</a> üzerinden ulaşabilirsiniz.</sub>
