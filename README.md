@@ -44,7 +44,7 @@ Akıllı sayaç verisinden **elektrik kaçağı riski** puanlayan ve saha deneti
 <td width="50%" valign="top">
 
 #### [FARMEYE-AI](https://github.com/Kadirduyan/FARMEYE-AI)
-Çoklu RTSP kamerayla **gerçek zamanlı çiftlik izleme**: GPU'da video çözme, YOLOv8 nesne tespiti ve ByteTrack ile çoklu nesne takibi, OpenGL hızlandırmalı masaüstü arayüzü.
+Çoklu RTSP kamerayla **gerçek zamanlı çiftlik izleme**: GPU'da video çözme, YOLOv8 nesne tespiti ve IoU tabanlı çoklu nesne takibi, OpenGL hızlandırmalı masaüstü arayüzü.
 
 `C++17` `Qt6 OpenGL` `GStreamer` `OpenCV DNN` `YOLOv8`
 
@@ -62,9 +62,9 @@ Endüstriyel **kapsül kalite kontrol** sistemi: görüntü işleme ile hata tes
 <td width="50%" valign="top">
 
 #### [FitnessCenter](https://github.com/Kadirduyan/FitnessCenter)
-Spor salonu yönetim ve randevu sistemi: rol tabanlı yetkilendirme, REST API ve OpenAI destekli antrenman / diyet önerileri.
+Spor salonu yönetim ve randevu sistemi: rol tabanlı yetkilendirme, REST API ve Gemini destekli antrenman / diyet önerileri.
 
-`C#` `ASP.NET Core 9` `EF Core` `SQL Server` `OpenAI API`
+`C#` `ASP.NET Core 9` `EF Core` `SQL Server` `Gemini API`
 
 </td>
 <td width="50%" valign="top">
@@ -77,8 +77,6 @@ Wi-Fi üzerinden kontrol edilen **akıllı kapı kilidi**: ESP8266, LM2596 ile g
 </td>
 </tr>
 </table>
-
-<sub>Diğer: <a href="https://github.com/Kadirduyan/vtysproje">vtysproje</a> — PostgreSQL (trigger, stored procedure) ve C# WinForms ile hastane yönetim sistemi.</sub>
 
 ---
 
